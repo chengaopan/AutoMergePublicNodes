@@ -1,4 +1,12 @@
 proxies:
+- name: 🇸🇪29@exclavevpn
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  port: 8443
+  server: 213.165.32.210
+  skip-cert-verify: true
+  sni: se-213-165-32-210.sslip.io
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   network: ws
@@ -12,20 +20,23 @@ proxies:
     headers:
       Host: ws.dhafhdtjdti.site
     path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - cipher: aes-256-gcm
   name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   type: ss
+- client-fingerprint: chrome
+  name: '🇸🇪 瑞典 | SWE #1'
+  network: ws
+  port: 443
+  server: 104.25.27.142
+  servername: sw.fouru.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: b88166e2-ffef-4739-ad01-1ab2deaaf985
+  ws-opts:
+    headers:
+      Host: sw.fouru.ir
+    path: /
