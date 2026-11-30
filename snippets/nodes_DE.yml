@@ -11,8 +11,46 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: 🏳[www.v2nodes.com] trojan-
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 193.108.119.78
+  type: trojan
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: trgrpc
+  name: 🇩🇪 德国 | DEU 16
+  network: grpc
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
+  type: trojan
+  udp: true
+- name: '🇩🇪 德国 | DEU #16'
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
   type: trojan

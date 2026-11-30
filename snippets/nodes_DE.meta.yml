@@ -22,43 +22,61 @@ proxies:
   - h2
   client-fingerprint: firefox
   grpc-opts:
+    grpc-mode: gun
     grpc-service-name: glush.de5.v1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  name: 🇩🇪 德国 | DEU 9
   network: grpc
   port: 443
-  server: cobblestone.merlano.monster
+  server: 72.56.238.135
   servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
-  network: ws
-  port: 443
-  server: sienna.merlano.monster
-  servername: sienna.merlano.monster
   tls: true
   type: vless
   udp: true
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   ws-opts:
     headers:
-      Host: sienna.merlano.monster
+      Host: mintleaf.moltex.click
     path: /api/de4/stream
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
+    grpc-mode: gun
     grpc-service-name: glush.de6.v1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: 🇩🇪 德国 | DEU
   network: grpc
   port: 443
   server: sandstone.gerqix.online
   servername: sandstone.gerqix.online
   tls: true
   type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de2.v1
+  name: 🇩🇪 德国 | DEU 2
+  network: grpc
+  port: 443
+  server: pebble.gerqix.online
+  servername: windlass.gerqix.online
+  tls: true
+  type: vless
+  udp: true
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
@@ -90,86 +108,87 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: 🏳[www.v2nodes.com] trojan-
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 193.108.119.78
   type: trojan
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_1|2.5MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.193.102.118
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_2|1008KB/s
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 13.40.26.209
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_3|2.6MB/s
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 35.177.3.53
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
-  name: 🇩🇪DE_4|1.7MB/s
-  network: ws
-  port: 42130
-  server: dl.zanjanphone.ir
-  servername: login.zanjanphone.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: a52b7abc-126c-4eb0-8978-2e1e93362ba0
-  ws-opts:
-    headers:
-      Host: login.zanjanphone.ir
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/49.0.2623.87 Safari/537.36
-    path: /
-  xudp: true
-- name: US_speednode_0027
+- name: 🇩🇪DE_1|1.0MB/s
+  password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_8|2.3MB/s
-  network: ws
-  port: 8443
-  server: 104.21.62.113
-  servername: cdn.memegift.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: cbfdab46-e183-4cc3-bab9-df954c8c601e
-  ws-opts:
-    headers:
-      Host: cdn.memegift.ir
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/46.0.2490.80 Safari/537.36
-    path: /vless-ws
-  xudp: true
+  username: 'null'
 - alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪 德国 | DEU #3'
+  network: ws
+  port: 443
+  server: woodgrain.filnex.baby
+  servername: larchbank.elvano.website
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: woodgrain.filnex.baby
+    path: /api/de2/stream
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: Arma2ra
+  name: 🇩🇪 德国 | DEU 5
+  network: grpc
+  port: 8450
+  server: 77.90.25.145
+  servername: arma2ra.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #6'
+  network: xhttp
+  port: 443
+  server: sunfield.moltex.click
+  servername: fennel.moltex.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  xhttp-opts:
+    host: sunfield.moltex.click
+    mode: auto
+    path: /api/de1/sync
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #7'
   network: ws
   port: 443
   server: 81.200.158.26
@@ -184,87 +203,9 @@ proxies:
     path: /api/de2/stream
 - alpn:
   - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de2.v1
-  name: 🇩🇪 德国 | DEU 2
-  network: grpc
-  port: 443
-  server: pebble.gerqix.online
-  servername: windlass.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #3'
-  network: ws
-  port: 443
-  server: foliose.merlano.monster
-  servername: bookcloth.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: foliose.merlano.monster
-    path: /api/de2/stream
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  port: 443
-  server: harbor.gerqix.online
-  servername: moorhen.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: harbor.gerqix.online
-    path: /api/de1/stream
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #6'
-  network: ws
-  port: 443
-  server: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: mintleaf.moltex.click
-    path: /api/de4/stream
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de5.v1
-  name: 🇩🇪 德国 | DEU 7
-  network: grpc
-  port: 443
-  server: 72.56.238.135
-  servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #8'
+  name: '🇩🇪 德国 | DEU #11'
   network: xhttp
   port: 443
   server: copperplate.gerqix.online
@@ -277,6 +218,111 @@ proxies:
     host: copperplate.gerqix.online
     mode: auto
     path: /api/de6/sync
+- client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #12'
+  network: xhttp
+  port: 443
+  server: 144.31.236.106
+  servername: r-de10.vpspanel.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 86baf393-1d50-44f2-ad6e-0bf0089fd334
+  xhttp-opts:
+    path: /y64dg77dnk7xzr5k
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  name: 🇩🇪 德国 | DEU 13
+  network: grpc
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #14'
+  network: xhttp
+  port: 443
+  server: prairie.moltex.click
+  servername: alderpond.moltex.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  xhttp-opts:
+    host: prairie.moltex.click
+    mode: auto
+    path: /api/de2/sync
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #15'
+  network: xhttp
+  port: 2083
+  server: s.vnexjet.ir
+  servername: s.vnexjet.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  xhttp-opts:
+    host: s.vnexjet.ir
+    mode: auto
+    path: /3f243525d9
+    x-padding-bytes: 100-1000
+- alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: trgrpc
+  name: 🇩🇪 德国 | DEU 16
+  network: grpc
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #17'
+  network: xhttp
+  port: 443
+  server: pigment.merlano.monster
+  servername: fieldmark.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  xhttp-opts:
+    host: pigment.merlano.monster
+    mode: auto
+    path: /api/de2/sync
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #1'
+  network: grpc
+  port: 443
+  server: sandstone.gerqix.online
+  servername: sandstone.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -290,12 +336,23 @@ proxies:
   tls: true
   type: vless
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #5'
+  network: grpc
+  port: 8450
+  server: 77.90.25.145
+  servername: arma2ra.ru
+  tls: true
+  type: vless
+  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #7'
+  name: '🇩🇪 德国 | DEU #9'
   network: grpc
   port: 443
   server: 72.56.238.135
@@ -303,3 +360,31 @@ proxies:
   tls: true
   type: vless
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #13'
+  network: grpc
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- name: '🇩🇪 德国 | DEU #16'
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
+  type: trojan
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
