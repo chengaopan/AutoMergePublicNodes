@@ -38,7 +38,19 @@ proxies:
     headers:
       Host: fraboijji.global.ssl.fastly.net.
     path: /
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #3'
+  network: ws
+  port: 14430
+  server: 138.124.70.41
+  servername: 138.124.70.41
+  tls: false
+  type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #5'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -86,6 +98,23 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #1'
+  network: xhttp
+  port: 443
+  server: 186.246.8.13
+  servername: wnl.bootless.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
+  xhttp-opts:
+    host: wnl.bootless.ru
+    mode: auto
+    path: /api/v2/stream
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
