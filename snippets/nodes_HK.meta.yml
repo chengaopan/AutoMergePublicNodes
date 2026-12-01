@@ -16,7 +16,7 @@ proxies:
   server: waic.pro.main.sys-metric-report.com
   type: ss
 - client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰HK_1|1.1MB/s
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -24,36 +24,53 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: 🇭🇰 香港|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK_2|4.4MB/s
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
-  skip-cert-verify: true
-  tfo: false
+  port: 16622
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '🇭🇰 香港 | HKG #2'
+  network: xhttp
+  port: 8443
+  server: 162.159.141.236
+  servername: hktk.210z.dev
   tls: true
   type: vless
   udp: true
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
-  ws-opts:
-    headers:
-      Host: senflarelink-node-71i.pages.dev
-    path: /
-    v2ray-http-upgrade: false
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  xhttp-opts:
+    host: hktk.210z.dev
+    mode: auto
+    path: /tiktok
+  xudp: true
 - alterId: 0
   cipher: auto
   name: '🇭🇰 香港 | HKG #1'
   network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  port: 44867
+  server: 47.244.120.197
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
   ws-opts:
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
+      Host: 47.244.120.197
+    path: /arki
