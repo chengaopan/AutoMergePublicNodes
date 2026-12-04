@@ -1,12 +1,4 @@
 proxies:
-- name: 🇩🇪  29@exclavevpn
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  port: 25232
-  server: es2b.h1cloud.club
-  skip-cert-verify: true
-  sni: 03e488t.es9.h1clayd.click
-  tls: false
-  type: hysteria2
 - name: 🇩🇪 1@exclavevpn
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
@@ -21,6 +13,17 @@ proxies:
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: grpc
   port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  network: grpc
+  port: 443
   server: 179.254.166.8
   servername: rankbackoff.cleanfoodshop.org
   tls: true
@@ -31,7 +34,7 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: glush.de5.v1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
   network: grpc
   port: 443
   server: 72.56.238.135
@@ -40,26 +43,11 @@ proxies:
   type: vless
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  network: ws
-  port: 443
-  server: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: mintleaf.moltex.click
-    path: /api/de4/stream
-- alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: glush.de6.v1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   network: grpc
   port: 443
   server: sandstone.gerqix.online
@@ -70,7 +58,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
   network: ws
   port: 443
   server: 81.200.158.26
@@ -83,16 +71,22 @@ proxies:
       Host: foliose.merlano.monster
     path: /api/de2/stream
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.128.109
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.170.95
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.143.169
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
@@ -106,86 +100,6 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_3|3.1MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-  udp: true
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.oJ09AKdAXxeT1XVH9VHp4x9eQv1dDo6l2BKRNUa48Tw
-  name: 🇩🇪DE_4|1.2MB/s
-  network: xhttp
-  port: 2087
-  server: 172.67.159.250
-  servername: hybo.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 23b08c57-de3b-4486-ae6e-4256d6009260
-  xhttp-opts:
-    host: hybo.ir
-    mode: auto
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_5|2.3MB/s
-  network: ws
-  port: 443
-  server: mybb.com
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_6|3.1MB/s
-  network: ws
-  port: 2053
-  server: 172.67.65.56
-  servername: whitecreeper.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
-  ws-opts:
-    headers:
-      Host: whitecreeper.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-    path: /proxyip=ProxyIP.SG.CMLiussss.Net
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_7|2.4MB/s
-  network: ws
-  port: 443
-  server: 104.24.30.89
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -193,43 +107,70 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_9|2.0MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - alpn:
-  - h3
-  - h2
   - http/1.1
-  client-fingerprint: ios
-  encryption: none
-  name: 🇩🇪DE_11|3.6MB/s
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #4'
   network: ws
   port: 443
-  server: 172.67.67.89
-  servername: 1.proxy2.us.ci.
+  server: mail3.besttotaldns.com
+  servername: mail3.besttotaldns.com
   tls: true
   type: vless
   udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  uuid: 18fe142e-1522-47ae-af55-bd8daf627320
   ws-opts:
     headers:
-      Host: 1.proxy2.us.ci.
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/61.0.3163.100 Safari/537.36
-    path: /?ed=2560
-  xudp: true
+      Host: mail3.besttotaldns.com
+    path: /wo9a5v3jcz
+- name: '🇩🇪 德国 | DEU #6'
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 7
+  port: 5390
+  server: 94.182.145.114
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #8'
+  network: xhttp
+  port: 443
+  server: 107.150.93.52
+  servername: 30b206c7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  xhttp-opts:
+    path: /
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #9'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.50.195
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #7'
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
+  tls: false
+  type: vmess
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -238,114 +179,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_16|3.2MB/s
-  network: ws
-  port: 8080
-  server: 104.25.0.1
-  servername: nautica-cff.kloningstrife002.workers.dev
-  type: vless
-  udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /138.2.74.219-28616
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_17|2.9MB/s
-  network: ws
-  port: 443
-  server: 172.67.67.178
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: ''
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_18|3.2MB/s
-  network: ws
-  port: 443
-  server: 172.67.67.178
-  servername: rayan-007.nastaran.dpdns.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/68.0.3440.106 Safari/537.36
-    path: /
-  xudp: true
-- cipher: 2022-blake3-aes-256-gcm
-  name: '🇩🇪 德国 | DEU #4'
-  password: 9k/CB5Sgifu50/Z7forXaQo64M+oeaXMvFZk/bGYZiM=:a6AQVWjCCztlTHDHYaxlvdF+83KRbmEcdlB9hhKfnXs=
-  port: 14326
-  server: 65.109.184.160
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 7
-  port: 36467
-  server: 65.109.184.160
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
-- name: '🇩🇪 德国 | DEU #8'
-  network: tcp
-  port: 28617
-  server: 65.109.184.160
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
-  ws-opts:
-    path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国 | DEU 11
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 36467
-  server: 65.109.184.160
-  tls: false
-  type: vmess
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #11'
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
