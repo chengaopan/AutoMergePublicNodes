@@ -6,12 +6,6 @@ proxies:
   server: 51.222.141.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
-- cipher: aes-256-gcm
   name: 🇨🇦[www.v2nodes.com] ss-CA-1558...
   password: Y6R9pAtvxxzmGC
   port: 5000
@@ -47,7 +41,7 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- name: '🏳[www.v2nodes.com] trojan- #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -59,17 +53,19 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   name: '🇨🇦 加拿大 | CAN #1'
-  network: ws
+  network: xhttp
   port: 443
-  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-  servername: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  server: cdn-411946.poiskfilma.org
+  servername: cdn-411946.poiskfilma.org
   tls: true
   type: vless
   udp: true
-  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
-  ws-opts:
-    headers:
-      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-    path: /vless
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  xhttp-opts:
+    host: cdn-411946.poiskfilma.org
+    mode: packet-up
+    path: /assets-sync-7f9dbe2a/
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
