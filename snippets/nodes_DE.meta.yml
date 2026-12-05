@@ -44,36 +44,51 @@ proxies:
   tls: true
   type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪[www.v2nodes.com] vless-DE-6...
+  network: ws
+  port: 80
+  server: 57.129.41.216
+  tls: false
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  ws-opts:
+    headers:
+      Host: ov-germany1.09vpn.com
+    path: /vless/
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.216
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-4959...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.128.109
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.170.95
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.143.169
+  server: 47.254.170.95
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
@@ -87,13 +102,6 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_1|2.2MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.183.65
-  type: ss
-  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -101,6 +109,86 @@ proxies:
   tls: true
   type: http
   udp: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪 德国 | DEU 3
+  network: grpc
+  port: 443
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #6'
+  network: xhttp
+  port: 443
+  server: alderbloom.gerqix.online
+  servername: inlet.gerqix.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  xhttp-opts:
+    host: inlet.gerqix.online
+    mode: packet-up
+    path: /api/de4/preview/
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 9
+  port: 5382
+  server: dashboard.abdshop.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #12'
+  network: xhttp
+  port: 443
+  server: 212.16.92.54
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  xhttp-opts:
+    host: mother-earth.fyi
+    mode: packet-up
+    path: /api/v1/uploadFile
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #3'
+  network: grpc
+  port: 443
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #9'
+  network: tcp
+  port: 5382
+  server: dashboard.abdshop.top
+  tls: false
+  type: vmess
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -109,90 +197,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0004
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0005
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇩🇪DE_7|3.3MB/s
-  network: ws
-  port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_8|3.5MB/s
-  network: xhttp
-  port: 443
-  server: render.com
-  servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd
-  xhttp-opts:
-    host: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-    mode: stream-one
-    path: /
-  xudp: true
-- name: 🇩🇪DE_9|2.6MB/s
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 443
-  server: 107.150.93.52
-  servername: 30b206c7.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  xhttp-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 5390
-  server: 94.182.145.114
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
-  port: 5390
-  server: 94.182.145.114
-  tls: false
-  type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
