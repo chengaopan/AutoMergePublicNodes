@@ -5,12 +5,83 @@ proxies:
   port: 42878
   server: 23.230.52.119
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.188
-  type: ss
+- name: 🇨🇦 加拿大 | CAN
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 🇺🇸 美国 | USA 9
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 131.196.254.151
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 🇺🇸 美国 | USA 10
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 45.192.200.133
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /x
+  name: 🇺🇸US_4|4.2MB/s
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  xudp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: 🇺🇸US_5|1.3MB/s
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - name: 🇺🇸 美国 | USA
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -76,32 +147,6 @@ proxies:
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 9
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 131.196.254.151
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 10
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 45.192.200.133
   skip-cert-verify: true
   sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
@@ -187,6 +232,19 @@ proxies:
   ws-opts:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 🇺🇸 美国 | USA 20
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
     path: /images
 - name: 🇺🇸 美国 | USA 21
   network: ws

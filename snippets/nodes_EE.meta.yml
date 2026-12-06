@@ -7,3 +7,32 @@ proxies:
   sni: w2y31bt.codyone.ru
   tls: false
   type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇪🇪EE_1|2.9MB/s
+  network: xhttp
+  port: 443
+  server: ee.lockaway.top
+  servername: ee.lockaway.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 498caca5-db82-4aa5-aae3-2461f3985365
+  xhttp-opts:
+    host: ee.lockaway.top
+    mode: auto
+    path: /api/v2/stream/
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: 16-32
+      max-connections: '0'
+    sc-max-each-post-bytes: 1000000
+    sc-min-posts-interval-ms: 30
+    x-padding-bytes: 100-1000
+  xudp: true
