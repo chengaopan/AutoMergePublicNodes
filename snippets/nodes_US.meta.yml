@@ -8,7 +8,7 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: random
-  name: 🇺🇸[www.v2nodes.com] vless-US-1...
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
   network: ws
   port: 443
   server: 144.34.171.49
@@ -21,13 +21,14 @@ proxies:
       Host: vpn.pokertool.site
     path: /ws-70a22f9c78d4cfa9
 - client-fingerprint: chrome
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  name: '🇺🇸 美国 | USA #10'
   network: tcp
   port: 443
   server: 199.102.217.41
   servername: www.microsoft.com
   tls: true
   type: vless
+  udp: true
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
@@ -37,75 +38,56 @@ proxies:
   port: 42878
   server: 23.230.52.119
   type: ss
-- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
-  name: 美国|@ripaojiedian
-  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+- name: 🇺🇸[www.v2nodes.com] trojan-US-...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 143.203.81.124
+  server: 172.86.126.128
   skip-cert-verify: true
-  sni: us1.fastline0927.com
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  name: 美国2|@ripaojiedian
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  port: 443
+  server: ra1.us.fastinterbf.com
+  skip-cert-verify: true
+  sni: ra1.us.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true
-- name: 🇨🇦 加拿大 | CAN
-  network: ws
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_1|3.8MB/s
+  obfs: ''
+  obfs-password: ''
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
+  port: 50246
+  server: 108.181.17.92
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 9
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 131.196.254.151
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 10
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 45.192.200.133
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  sni: api.push.apple.com
+  type: hysteria2
+  up: ''
 - alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: 🇺🇸US_4|4.2MB/s
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+  - h2
+  client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  xudp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
 - alterId: 0
   cipher: auto
   http-opts:
@@ -115,263 +97,170 @@ proxies:
     method: GET
     path:
     - /x
-  name: 🇺🇸US_5|1.3MB/s
+  name: '🇺🇸 美国 | USA #1'
   network: http
-  port: 52080
+  port: 23567
   server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: 🇺🇸US_6|4.2MB/s
-  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-  port: 35001
-  server: 104.223.109.230
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 3
+  network: grpc
+  port: 443
+  server: u.1126-4.kdns.fr
+  servername: u.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 2083
+  server: 104.21.87.20
+  servername: cdn.crackerbinam.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  ws-opts:
+    headers:
+      Host: cdn.crackerbinam.org
+    path: /connect-a7b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 7
+  network: grpc
+  port: 443
+  server: kkkkk.1126-4.kdns.fr
+  servername: kkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 8
+  network: grpc
+  port: 443
+  server: kkkkkk.1126-4.kdns.fr
+  servername: kkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 9
+  network: grpc
+  port: 443
+  server: kkkk.1126-4.kdns.fr
+  servername: kkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- name: 🇺🇸 美国 | USA 11
+  password: 2f21df75-07dd-4205-a040-d2a56fe82be2
+  port: 443
+  server: signal.lovehk.xyz
   skip-cert-verify: true
-  sni: bing.com
+  sni: signal.lovehk.xyz
   type: anytls
   udp: true
-- name: 🇺🇸US_7|2.3MB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_8|1.8MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 - alpn:
-  - h3
+  - h2
   client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_9|1.2MB/s
+  name: '🇺🇸 美国 | USA #11'
   network: xhttp
   port: 443
-  server: ccc.88-02.kdns.fr
-  servername: ccc.88-02.kdns.fr
+  server: ooo.000-3.kdns.fr
+  servername: ooo.000-3.kdns.fr
   tls: true
   type: vless
   udp: true
   uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
   xhttp-opts:
-    host: ccc.88-02.kdns.fr
+    host: ooo.000-3.kdns.fr
     mode: auto
-    path: /nD2OP0o6gTVDnxlb
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇺🇸US_10|1.9MB/s
-  network: xhttp
-  port: 443
-  server: rrr.260920-006.ccwu.cc
-  servername: rrr.260920-006.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: rrr.260920-006.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: 🇺🇸US_11|2.8MB/s
-  password: d0rfia3gczd6
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-31.204.22.113
-- name: 🇺🇸US_12|2.9MB/s
-  password: 8ad5eunh3y35
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-31.204.22.93
-- name: 🇺🇸US_13|2.8MB/s
-  password: zy2hmqcbqn3e
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-158.46.197.241
-- name: 🇺🇸US_14|2.1MB/s
-  password: wxm83mqupmpl
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-72.56.164.160
-- name: 🇺🇸US_15|2.3MB/s
-  password: 8h8yiwjh7k1k
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
-- name: 🇺🇸US_16|2.8MB/s
-  password: lloe5qsu194c
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-92.112.88.166
-- name: 🇺🇸US_17|2.1MB/s
-  password: 9p27ahf20ga4
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-31.204.24.222
-- name: 🇺🇸US_18|1.3MB/s
-  password: vao32zc16ysw
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_151cd310-zone-isp_proxy1-ip-31.105.180.68
-- name: 🇺🇸 美国 | USA
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 159.195.76.131
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 2
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.80
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: '🇺🇸 美国 | USA #3'
-  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
-  port: 443
-  server: 186.241.106.5
-  skip-cert-verify: true
-  sni: 186.241.106.5
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 4
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 193.219.97.183
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: '🇺🇸 美国 | USA #5'
-  network: tcp
-  port: 35546
-  server: 104.194.132.107
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-  ws-opts:
-    path: /
-- name: 🇺🇸 美国 | USA 7
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.29
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 8
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 11
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 35.78.169.69
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 12
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 216.238.79.83
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+    path: /QXmGxE0L5EiNTZSLayF79ecS
 - name: 🇺🇸 美国 | USA 13
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  password: 0324fbc29561
   port: 443
-  server: 5.181.158.96
+  server: sdf65h46wr.df6h451rh.xin
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  sni: images.ctfassets.net
+  type: anytls
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+- cipher: aes-256-cfb
+  name: '🇺🇸 美国 | USA #12'
+  password: amazonskr05
+  port: 443
+  server: 43.110.53.59
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 15
+  network: grpc
+  port: 443
+  server: kkkkkkk.1126-4.kdns.fr
+  servername: kkkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 16
+  network: grpc
+  port: 443
+  server: uuuuu.1126-4.kdns.fr
+  servername: uuuuu.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #14'
+  name: '🇺🇸 美国 | USA #15'
   network: xhttp
   port: 443
   server: cccc.88-02.kdns.fr
@@ -384,207 +273,140 @@ proxies:
     host: cccc.88-02.kdns.fr
     mode: auto
     path: /czTFOTUIUFby5SWG0UxqQZDet5H
-- name: 🇺🇸 美国 | USA 15
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #16'
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 107.170.49.53
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 16
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 18
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 104.248.153.206
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #19'
-  network: ws
-  port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
+  port: 2083
+  server: cdn.crackerbinam.org
+  servername: cdn.crackerbinam.org
   tls: true
   type: vless
   udp: true
-  uuid: 977a195d-42cd-4ebe-be36-19eb15ce79fb
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
   ws-opts:
     headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /ws
-- name: 🇺🇸 美国 | USA 20
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+      Host: cdn.crackerbinam.org
+    path: /connect-a7b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: 🇺🇸 美国 | USA 20
+  network: grpc
   port: 443
-  server: 43651efe.cf.877774.xyz
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
+  server: kk.1126-4.kdns.fr
+  servername: kk.1126-4.kdns.fr
+  tls: true
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 21
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #3'
+  network: grpc
   port: 443
-  server: 132.243.28.205
+  server: u.1126-4.kdns.fr
+  servername: u.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #7'
+  network: grpc
+  port: 443
+  server: kkkkk.1126-4.kdns.fr
+  servername: kkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #8'
+  network: grpc
+  port: 443
+  server: kkkkkk.1126-4.kdns.fr
+  servername: kkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #9'
+  network: grpc
+  port: 443
+  server: kkkk.1126-4.kdns.fr
+  servername: kkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #13'
+  network: grpc
+  port: 443
+  server: kkkkkkk.1126-4.kdns.fr
+  servername: kkkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #14'
+  network: grpc
+  port: 443
+  server: uuuuu.1126-4.kdns.fr
+  servername: uuuuu.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #18'
+  network: grpc
+  port: 443
+  server: kk.1126-4.kdns.fr
+  servername: kk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  tls: true
+  type: http
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🇺🇸 美国 | USA 22
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2087
-  server: 47.250.81.46
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: '🇺🇸 美国 | USA #1'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 159.195.76.131
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #2'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.80
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #4'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 193.219.97.183
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #7'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.29
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #8'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #9'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 131.196.254.151
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #10'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 45.192.200.133
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #11'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 35.78.169.69
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #12'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 216.238.79.83
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #13'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 5.181.158.96
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #15'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 107.170.49.53
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #16'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #18'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 104.248.153.206
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #20'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 43651efe.cf.877774.xyz
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #21'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 132.243.28.205
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇺🇸 美国 | USA #22'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2087
-  server: 47.250.81.46
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
