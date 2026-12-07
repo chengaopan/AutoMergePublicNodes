@@ -26,6 +26,18 @@ proxies:
     path: /
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   network: ws
+  port: 14430
+  server: 138.124.70.41
+  servername: 138.124.70.41
+  tls: false
+  type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #3'
+  network: ws
   port: 80
   server: ov-france1.09vpn.com
   servername: ov-france1.09vpn.com
@@ -52,25 +64,40 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 172.99.189.142
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 167.17.64.22
   type: ss
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇫🇷FR_2|1.6MB/s
-  network: tcp
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   password: 5GLNLmNZFM
-  port: 8443
+  port: 2083
   server: 159.194.246.98
   skip-cert-verify: false
   sni: 159.194.246.98
   type: trojan
+- name: 🇫🇷 法国 | FRA 2
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
   udp: true
 - name: FR_speednode_0007
   port: 6103
@@ -78,28 +105,4 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🇫🇷FR_6|4.0MB/s
-  password: 'null'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇫🇷FR_7|3.1MB/s
-  password: 'null'
-  port: 8090
-  server: 80.124.109.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '🇫🇷 法国 | FRA #1'
-  password: 5GLNLmNZFM
-  port: 2083
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan
   udp: true
