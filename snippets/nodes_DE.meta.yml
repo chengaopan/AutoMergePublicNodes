@@ -3,14 +3,14 @@ proxies:
   name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   network: ws
   port: 443
-  server: xray-bzvhnc.cranl.net
-  servername: xray-bzvhnc.cranl.net
+  server: wallweb-c24d-3e0d-2uwfg2.cranl.net
+  servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
   tls: true
   type: vless
-  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
   ws-opts:
     headers:
-      Host: xray-bzvhnc.cranl.net
+      Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
     path: /vless
 - client-fingerprint: chrome
   grpc-opts:
@@ -23,23 +23,10 @@ proxies:
   tls: true
   type: vless
   uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
-  network: ws
-  port: 443
-  server: xray-c02-3pkt1e.cranl.net
-  servername: xray-c02-3pkt1e.cranl.net
-  tls: true
-  type: vless
-  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
-  ws-opts:
-    headers:
-      Host: xray-c02-3pkt1e.cranl.net
-    path: /vless
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -50,7 +37,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -58,12 +45,23 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪[www.v2nodes.com] vless-DE-6...
+  network: ws
+  port: 80
+  server: 57.129.41.216
+  tls: false
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  ws-opts:
+    headers:
+      Host: ov-germany1.09vpn.com
+    path: /vless/
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
@@ -76,12 +74,6 @@ proxies:
   port: 443
   server: 47.254.149.88
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
   password: RexnBgU7EV5ADxG
@@ -89,13 +81,12 @@ proxies:
   server: 213.202.208.199
   type: ss
 - name: 🇩🇪[www.v2nodes.com] trojan-DE-...
-  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   sni: hk.catxstar.com
   type: trojan
-- name: 🇩🇪DE_2|2.0MB/s
+- name: 🇩🇪 德国 | DEU 7
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -103,89 +94,85 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_1|1.1MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.148.169
-  type: ss
-  udp: true
-- name: 🇩🇪DE_3|3.2MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #1'
+  network: ws
+  port: 2053
+  server: 172.66.129.144
+  servername: hhh-73a.pages.dev
   tls: true
-  type: http
-- name: US_speednode_0027
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: hhh-73a.pages.dev
+    path: /items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #2'
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
+  server: 172.66.197.28
+  servername: senflarelink-node-pjmtc3.pages.dev
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇩🇪DE_5|2.8MB/s
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-pjmtc3.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #5'
+  network: ws
+  port: 2087
+  server: 162.159.138.122
+  servername: hhh-73a.pages.dev
   tls: true
-  type: http
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_6|1.6MB/s
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 3.10.180.146
-  type: ss
+  type: vless
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_7|2.0MB/s
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: hhh-73a.pages.dev
+    path: /img/payment/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: 18.170.58.232
-  type: ss
+  server: 162.159.129.239
+  servername: senflarelink-node-71i.pages.dev
+  tls: true
+  type: vless
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_8|1.6MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.81.101
-  type: ss
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-71i.pages.dev
+    path: /
+- client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #8'
+  network: xhttp
+  port: 8010
+  server: 31.76.30.253
+  servername: fi2.detectivegame.world
+  tls: true
+  type: vless
   udp: true
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  xhttp-opts:
+    host: fi2.detectivegame.world
+    mode: auto
+    path: /xh
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_9|1.1MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.110.244
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_10|2.1MB/s
+  name: '🇩🇪 德国 | DEU #9'
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   port: 443
-  server: 52.47.136.80
+  server: 15.236.39.0
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_11|2.2MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.224.211.77
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_12|1.6MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.188.83.244
-  type: ss
-  udp: true
-- name: 🇩🇪DE_16|2.7MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: DE_speednode_0003
   password: None
   port: 443

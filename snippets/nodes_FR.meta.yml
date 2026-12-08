@@ -70,46 +70,26 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.175
   type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-- name: 🇫🇷FR_1|1.8MB/s
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇷FR_2|2.1MB/s
-  network: ws
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  name: '🇫🇷 法国 | FRA #1'
+  network: xhttp
   port: 443
-  server: presstv.com
-  servername: d3cpw53jfl2hkb.cloudfront.net
+  server: url.valuenethealth.ir
+  servername: sni.valuenethealth.ir
   tls: true
   type: vless
   udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d3cpw53jfl2hkb.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+  uuid: 2d8a9bbe-e3a0-642f-ef53-4dede527b315
+  xhttp-opts:
+    host: qornqavel.global.ssl.fastly.net
+    mode: auto
     path: /
-  xudp: true
+    x-padding-bytes: 32-256
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
