@@ -1,6 +1,15 @@
 proxies:
+- name: 'Channel : @Daily_Configs'
+  obfs: salamander
+  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
+  port: 8444
+  server: 82.27.2.201
+  sni: n-eu-oidh.amberfieldtech.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   network: ws
   port: 443
   server: 164.92.228.56
@@ -12,17 +21,6 @@ proxies:
     headers:
       Host: senflarelink-node-pjmtc3.pages.dev
     path: /
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  network: grpc
-  port: 443
-  server: 179.254.166.7
-  servername: slotsecondary.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
@@ -34,18 +32,7 @@ proxies:
   tls: true
   type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  network: grpc
-  port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   port: 49313
   server: 159.195.207.238
   tls: false
@@ -68,24 +55,20 @@ proxies:
   port: 443
   server: 47.254.149.88
   type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
-  type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-4959...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.128.109
   type: ss
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+- name: '🇩🇪 德国 | DEU #1'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: 🇩🇪 德国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
@@ -101,65 +84,106 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #3'
+- name: 🇩🇪DE_2|3.8MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: DK_speednode_0005
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- country: 🇸🇬SG
+  name: 🇩🇪DE_4|1.2MB/s
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: 🇩🇪DE_6|3.4MB/s
   network: xhttp
-  port: 8010
-  server: 31.76.30.253
-  servername: fi2.detectivegame.world
+  port: 443
+  server: url.valuenethealth.ir
+  servername: sni.valuenethealth.ir
   tls: true
   type: vless
   udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  uuid: f473fb51-88e7-e6ad-beb4-adf4ac5f6c06
   xhttp-opts:
-    host: fi2.detectivegame.world
+    host: jexnoral.global.ssl.fastly.net
     mode: auto
-    path: /xh
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 5
+      h-max-request-times: 300-600
+      h-max-reusable-secs: 180-300
+      max-concurrency: 2-4
+      max-connections: '0'
+    x-padding-bytes: 32-256
+  xudp: true
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  packet-encoding: xudp
+  name: '🇩🇪 德国 | DEU #2'
+  network: tcp
   port: 443
-  server: 172.67.76.35
-  servername: jghj-4yv.pages.dev
+  server: 216.106.187.170
+  servername: kuruish.org
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: ws
-  packet-encoding: xudp
+    path: /
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪 德国 | DEU 3
+  network: grpc
   port: 443
-  server: 172.66.129.65
-  servername: jghj-4yv.pages.dev
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #6'
+  name: '🇩🇪 德国 | DEU #7'
   network: ws
-  packet-encoding: xudp
-  port: 2083
-  server: 162.159.158.225
-  servername: jghj-4yv.pages.dev
+  port: 8443
+  server: 162.159.152.114
+  servername: iok990.pages.dev
   tls: true
   type: vless
   udp: true
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: jghj-4yv.pages.dev
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
+      Host: iok990.pages.dev
+    path: /
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #3'
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
 - name: DE_speednode_0003
   password: None
   port: 443
