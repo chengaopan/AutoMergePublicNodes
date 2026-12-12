@@ -18,22 +18,10 @@ proxies:
   server: 38.91.107.188
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1616... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  type: ss
-- cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 137.184.89.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
   type: ss
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1539...
@@ -41,7 +29,9 @@ proxies:
   port: 2375
   server: 15.204.247.124
   type: ss
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
   http-opts:
     headers:
@@ -50,12 +40,25 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #2'
+  name: '🇺🇸 美国 | USA #7'
   network: http
-  port: 52080
+  port: 23567
   server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #12'
+  network: ws
+  port: 8443
+  server: 107.172.3.234
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  ws-opts:
+    path: /609f98eb5e487534
