@@ -26,18 +26,6 @@ proxies:
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
-- name: '🇺🇸[www.v2nodes.com] vless-US-1... #3'
-  network: ws
-  port: 30016
-  server: uspanel.unixzone.us
-  servername: uspanel.unixzone.us
-  tls: false
-  type: vless
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-  ws-opts:
-    headers:
-      Host: uspanel.unixzone.us
-    path: /usserver
 - cipher: chacha20-ietf-poly1305
   name: 🇺🇸[www.v2nodes.com] ss-US-1620...
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
@@ -56,73 +44,128 @@ proxies:
   port: 19999
   server: 38.91.107.188
   type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1616... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1539...
-  password: faBAoD54k87UJG7
-  port: 2375
-  server: 15.204.247.124
-  type: ss
-- auth: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
-  fingerprint: 965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6
+- name: 🇺🇸[www.v2nodes.com] trojan-US-...
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27240
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- alpn:
+  - http/1.1
+  client-fingerprint: android
   name: '🇺🇸 美国 | USA #1'
-  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
-  port: 8443
-  server: 16.216.65.131
-  skip-cert-verify: true
-  sni: video131.dxpros.space
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 2
-  port: 20022
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
+  network: xhttp
+  port: 443
+  server: u9.000000805.kdns.fr
+  servername: u9.000000805.kdns.fr
+  tls: true
+  type: vless
   udp: true
-  up: 11
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: u9.000000805.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 3
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #2'
+  network: xhttp
+  port: 443
+  server: b0.iran.pvf.cc
+  servername: b0.iran.pvf.cc
+  tls: true
+  type: vless
   udp: true
-  up: 11
+  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
+  xhttp-opts:
+    host: b0.iran.pvf.cc
+    mode: auto
+    path: /W57AJg5JgeeXFs547gb2fitct
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #3'
+  network: xhttp
+  port: 443
+  server: g8.0000p.kdns.fr
+  servername: g8.0000p.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: g8.0000p.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- client-fingerprint: unsafe
+  name: '🇺🇸 美国 | USA #5'
+  network: ws
+  port: 443
+  server: 172.67.146.30
+  servername: 3.66-02.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: 3.66-02.kdns.fr
+    path: /75ORQgNr6jZIslIsSj
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #6'
+  network: xhttp
+  port: 443
+  server: u4.000000805.kdns.fr
+  servername: u4.000000805.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: u4.000000805.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #7'
+  network: xhttp
+  port: 443
+  server: u3.000000801.kdns.fr
+  servername: u3.000000801.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
+  xhttp-opts:
+    host: u3.000000801.kdns.fr
+    mode: auto
+    path: /W57AJg5JgeeXFs547gb2fitct
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #8'
+  network: xhttp
+  port: 443
+  server: b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr
+  servername: b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
 - alpn:
   - h3
   congestion-controller: bbr
   disable-sni: false
-  name: 🇺🇸 美国 | USA 4
+  name: 🇺🇸 美国 | USA 9
   password: alvin9999.com
   port: 33556
   reduce-rtt: false
@@ -133,41 +176,177 @@ proxies:
   type: tuic
   udp-relay-mode: native
   uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #2'
-  network: ws
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #11'
+  network: xhttp
   port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
+  server: g3.0000p.kdns.fr
+  servername: g3.0000p.kdns.fr
   tls: true
   type: vless
   udp: true
-  uuid: fa2ced7f-ab56-4c6a-aa6c-d0a5aa1989f9
-  ws-opts:
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /ws
-- encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  http-opts:
-    headers:
-      Host:
-      - hubspot.com
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #4'
-  network: http
-  port: 22
-  server: hozix.ge.takrah.xyz
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: g3.0000p.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #12'
+  network: xhttp
+  port: 443
+  server: r2.0000888.kdns.fr
+  servername: r2.0000888.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: r2.0000888.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #13'
+  network: xhttp
+  port: 443
+  server: r3.0000888.kdns.fr
+  servername: r3.0000888.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: r3.0000888.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #14'
+  network: xhttp
+  port: 443
+  server: y7.0000097x.kdns.fr
+  servername: y7.0000097x.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: y7.0000097x.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #16'
+  network: xhttp
+  port: 443
+  server: s9.taiwan-3.ccwu.cc
+  servername: s9.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: s9.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #17'
+  network: xhttp
+  port: 443
+  server: n3.x99999999x-s.kdns.fr
+  servername: n3.x99999999x-s.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: n3.x99999999x-s.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #19'
+  network: xhttp
+  port: 443
+  server: r1.0000888.kdns.fr
+  servername: r1.0000888.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: r1.0000888.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #20'
+  network: xhttp
+  port: 443
+  server: f4.04444444.kdns.fr
+  servername: f4.04444444.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: f4.04444444.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #21'
+  network: xhttp
+  port: 443
+  server: f1.04444444.kdns.fr
+  servername: f1.04444444.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  xhttp-opts:
+    host: f1.04444444.kdns.fr
+    mode: auto
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+- name: '🇺🇸 美国 | USA #22'
+  network: tcp
+  port: 29935
+  server: 154.36.144.92
   tls: false
   type: vless
   udp: true
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-- name: '🇺🇸 美国 | USA #5'
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27240
-  server: f01.fzvip1.com
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+  ws-opts:
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #23'
+  network: http
+  port: 52080
+  server: 172.245.106.236
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
