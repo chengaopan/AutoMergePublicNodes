@@ -7,38 +7,56 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 🇺🇸[www.v2nodes.com] vless-US-1...
-  network: tcp
+- client-fingerprint: chrome
+  name: 🇺🇸[www.v2nodes.com] vless-US-1...
+  network: ws
+  port: 443
+  server: cdn.664667.xyz
+  servername: baoke.664667.xyz
+  tls: true
+  type: vless
+  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  ws-opts:
+    headers:
+      Host: baoke.664667.xyz
+    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+- client-fingerprint: chrome
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  network: ws
+  port: 443
+  server: 172.67.188.1
+  servername: youtube-user1980ai.894565.xyz
+  tls: true
+  type: vless
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  ws-opts:
+    headers:
+      Host: youtube-user1980ai.894565.xyz
+    path: /youtube-user1980ai
+- client-fingerprint: chrome
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #2'
+  network: ws
+  port: 443
+  server: 52.84.222.33
+  servername: d2cm0e01u53o0i.cloudfront.net
+  tls: true
+  type: vless
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  ws-opts:
+    headers:
+      Host: d2cm0e01u53o0i.cloudfront.net
+    path: /
+- name: '🇺🇸[www.v2nodes.com] vless-US-1... #3'
   port: 29935
   server: 154.36.144.92
   tls: false
   type: vless
   uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #2'
-  network: tcp
-  port: 443
-  server: 199.102.217.41
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-  ws-opts:
-    path: /
 - cipher: chacha20-ietf-poly1305
   name: 🇺🇸[www.v2nodes.com] ss-US-1620...
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.134
   type: ss
 - name: 🇺🇸[www.v2nodes.com] trojan-US-...
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
@@ -47,98 +65,111 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- alpn:
-  - http/1.1
-  client-fingerprint: android
+- client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #1'
-  network: xhttp
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: b3.iran.pvf.cc
-  servername: b3.iran.pvf.cc
+  server: 162.159.198.1
+  servername: senflarelink-node-86rj98.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: b3.iran.pvf.cc
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - h3
-  client-fingerprint: chrome
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-86rj98.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.224.170.55
+  servername: senflarelink-node-id69yf.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-id69yf.pages.dev
+    path: /
+- client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #3'
-  network: xhttp
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: t7.20260926-1x.ccwu.cc
-  servername: t7.20260926-1x.ccwu.cc
+  server: 104.16.240.47
+  servername: senflarelink-node-d0tqfk.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: fa18c8eb-32f1-474f-9b36-8f8e928a3e8c
-  xhttp-opts:
-    host: t7.20260926-1x.ccwu.cc
-    mode: auto
-    path: /RP1bR4aR7PwrQurkOP2EK1R
-- alpn:
-  - http/1.1
-  client-fingerprint: android
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-d0tqfk.pages.dev
+    path: /
+- client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #4'
-  network: xhttp
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: b8.iran.pvf.cc
-  servername: b8.iran.pvf.cc
+  server: 95.169.8.159
+  servername: senflarelink-node-86rj98.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: b8.iran.pvf.cc
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-86rj98.pages.dev
+    path: /
+- client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #5'
-  network: xhttp
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: s0.taiwan-3.ccwu.cc
-  servername: s0.taiwan-3.ccwu.cc
+  server: 104.16.254.199
+  servername: senflarelink-node-08gxpi.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  xhttp-opts:
-    host: s0.taiwan-3.ccwu.cc
-    mode: auto
-    path: /n62obVJjMAsZQoBeO7w
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 6
-  port: 20022
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 20
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-08gxpi.pages.dev
+    path: /
 - client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #6'
   network: ws
+  packet-encoding: xudp
   port: 443
-  server: cdn.664667.xyz
-  servername: baoke.664667.xyz
+  server: 104.16.246.132
+  servername: senflarelink-node-qzvkhg.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   ws-opts:
     headers:
-      Host: baoke.664667.xyz
-    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+      Host: senflarelink-node-qzvkhg.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #7'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.16.251.164
+  servername: senflarelink-node-s7a3wx.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-s7a3wx.pages.dev
+    path: /
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -147,98 +178,122 @@ proxies:
   name: 🇺🇸 美国 | USA 8
   port: 20022
   protocol: udp
-  server: 137.175.82.41
+  server: 137.175.82.44
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   udp: true
   up: 11
 - alpn:
+  - h2
   - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #7'
-  network: xhttp
-  port: 443
-  server: b6.iran.pvf.cc
-  servername: b6.iran.pvf.cc
-  tls: true
-  type: vless
+  name: 🇺🇸 美国 | USA 10
+  password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
+  port: 9443
+  server: nl42.x8lab.org
+  skip-cert-verify: true
+  sni: patch.8ipgames.net
+  type: trojan
   udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: b6.iran.pvf.cc
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
 - alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #8'
-  network: xhttp
-  port: 443
-  server: t7.000oo.kdns.fr
-  servername: t7.000oo.kdns.fr
-  tls: true
-  type: vless
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 11
+  port: 20022
+  protocol: udp
+  server: 137.175.82.42
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
   udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: t7.000oo.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #9'
-  network: xhttp
-  port: 443
-  server: u3.000000801.kdns.fr
-  servername: u3.000000801.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: u3.000000801.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #10'
-  network: xhttp
-  port: 443
-  server: n1.x99999999x-s.kdns.fr
-  servername: n1.x99999999x-s.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-  xhttp-opts:
-    host: n1.x99999999x-s.kdns.fr
-    mode: auto
-    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
-- alpn:
-  - http/1.1
-  client-fingerprint: android
+  up: 20
+- client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #12'
-  network: xhttp
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: u4.000000801.kdns.fr
-  servername: u4.000000801.kdns.fr
+  server: 104.16.246.188
+  servername: senflarelink-node-85obl8.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: u4.000000801.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-85obl8.pages.dev
+    path: /
+- alpn:
+  - h3
+  congestion-controller: bbr
+  disable-sni: false
+  name: 🇺🇸 美国 | USA 16
+  password: alvin9999.com
+  port: 33556
+  reduce-rtt: false
+  request-timeout: 0
+  server: 198.247.70.193
+  skip-cert-verify: true
+  sni: quick2.634570.xyz
+  type: tuic
+  udp-relay-mode: native
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #14'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 138.128.193.148
+  servername: senflarelink-node-qzvkhg.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-qzvkhg.pages.dev
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #15'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 22
+  port: 20022
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 20
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 15
+  name: 🇺🇸 美国 | USA 24
   port: 11008
   protocol: udp
   server: 38.6.222.132
@@ -247,159 +302,25 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #13'
-  network: xhttp
-  port: 443
-  server: t9.000oo.kdns.fr
-  servername: t9.000oo.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: t9.000oo.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #14'
-  network: xhttp
-  port: 443
-  server: n0.x99999999x-s.kdns.fr
-  servername: n0.x99999999x-s.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-  xhttp-opts:
-    host: n0.x99999999x-s.kdns.fr
-    mode: auto
-    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #15'
-  network: xhttp
-  port: 443
-  server: t1.000oo.kdns.fr
-  servername: t1.000oo.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: t1.000oo.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #16'
-  network: xhttp
-  port: 443
-  server: b9.iran.pvf.cc
-  servername: b9.iran.pvf.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: b9.iran.pvf.cc
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #17'
-  network: xhttp
-  port: 443
-  server: b2.iran.pvf.cc
-  servername: b2.iran.pvf.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: b2.iran.pvf.cc
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #20'
-  network: xhttp
-  port: 443
-  server: b1.iran.pvf.cc
-  servername: b1.iran.pvf.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: b1.iran.pvf.cc
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #21'
-  network: xhttp
-  port: 443
-  server: t4.000oo.kdns.fr
-  servername: t4.000oo.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: t4.000oo.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
 - client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #22'
+  name: '🇺🇸 美国 | USA #19'
   network: ws
+  packet-encoding: xudp
   port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
+  server: 104.16.249.246
+  servername: senflarelink-node-6fsn9b.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 6629cf05-0fa0-480f-89b1-706f0a89f0d7
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   ws-opts:
     headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /ws
-- client-fingerprint: firefox
-  name: '🇺🇸 美国 | USA #23'
-  network: ws
-  port: 443
-  server: 172.67.146.30
-  servername: 3.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  ws-opts:
-    headers:
-      Host: 3.66-02.kdns.fr
-    path: /75ORQgNr6jZIslIsSj
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #24'
-  network: xhttp
-  port: 443
-  server: t8.000oo.kdns.fr
-  servername: t8.000oo.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  xhttp-opts:
-    host: t8.000oo.kdns.fr
-    mode: auto
-    path: /W57AJg5JgeeXFs547gb2fitct
+      Host: senflarelink-node-6fsn9b.pages.dev
+    path: /
+- name: '🇺🇸 美国 | USA #9'
+  password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
+  port: 9443
+  server: nl42.x8lab.org
+  skip-cert-verify: true
+  sni: patch.8ipgames.net
+  type: trojan
