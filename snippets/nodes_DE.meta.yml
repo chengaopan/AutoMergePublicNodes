@@ -5,17 +5,18 @@ proxies:
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
   port: 443
   server: hhhhh.apruxdomain.lol
+  skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
-- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   port: 8009
   server: static.237.152.62.46.clients.your-server.de
   tls: true
   type: vless
   uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   network: ws
   port: 443
   server: lay-prairie-corporation-lines.trycloudflare.com
@@ -27,16 +28,29 @@ proxies:
     headers:
       Host: lay-prairie-corporation-lines.trycloudflare.com
     path: /AXiiovrXQp
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
   port: 8443
   server: 153.52.85.142
   tls: false
   type: vless
   uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+- encryption: none
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  network: ws
+  port: 443
+  server: mskmmg.dynv6.net
+  servername: mskmmg.dynv6.net
+  tls: true
+  type: vless
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  ws-opts:
+    headers:
+      Host: mskmmg.dynv6.net
+    path: /ws-msk-de
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   network: grpc
   port: 443
   server: 179.254.166.3
@@ -47,7 +61,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -58,7 +72,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -69,7 +83,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -80,7 +94,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   network: ws
   port: 443
   server: mintleaf.moltex.click
@@ -92,7 +106,7 @@ proxies:
     headers:
       Host: mintleaf.moltex.click
     path: /api/de4/stream
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
   port: 2096
   server: 191.217.215.228
   tls: false
@@ -100,28 +114,20 @@ proxies:
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   ws-opts:
     path: /cdn/v3/live
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #13'
   port: 443
   server: 216.106.187.170
   servername: kuruish.org
   tls: true
   type: vless
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🇩🇪[www.v2nodes.com] vless-DE-6...
-  port: 80
-  server: ov-germany1.09vpn.com
-  tls: false
-  type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  ws-opts:
-    path: /vless/
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1625...
   password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
@@ -146,12 +152,14 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
-  type: ss
+- name: '🇩🇪 德国 | DEU #3'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -165,6 +173,27 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.40.53
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #6'
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.135.5.239
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=
+  port: 443
+  server: 172.104.231.229
+  type: ss
+  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
