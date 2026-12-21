@@ -39,11 +39,12 @@ proxies:
   server: 158.173.142.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇸🇬SG_2|1.3MB/s
+  name: 🇸🇬SG_1|2.3MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.209
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -74,16 +75,30 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇸🇬SG_1|1.1MB/s
+  name: 新加坡|@ripaojiedian
   network: tcp
   port: 1270
-  server: 155.117.141.17
+  server: 158.173.142.208
   servername: xmfhlpy.com
-  skip-cert-verify: false
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 新加坡2|@ripaojiedian
+  network: tcp
+  port: 1270
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬SG_2|1.6MB/s
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  sni: 154.26.138.233
+  tls: true
+  type: http
