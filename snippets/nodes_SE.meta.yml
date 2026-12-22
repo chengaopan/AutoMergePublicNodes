@@ -34,10 +34,42 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- cipher: aes-256-gcm
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
   name: '🇸🇪 瑞典 | SWE #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.63
-  type: ss
+  network: xhttp
+  port: 443
+  server: vpnosiris-id-3.avngshop.ir
+  servername: office.net
+  tls: true
+  type: vless
   udp: true
+  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
+  xhttp-opts:
+    host: ulvazoren.global.ssl.fastly.net
+    mode: auto
+    path: /
+    sc-max-each-post-bytes: 32768
+    sc-min-posts-interval-ms: 5
+    x-padding-bytes: 32-256
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 瑞典 | SWE 2
+  port: 1270
+  server: 62.93.166.174
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 瑞典 | SWE #2'
+  network: tcp
+  port: 1270
+  server: 62.93.166.174
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
