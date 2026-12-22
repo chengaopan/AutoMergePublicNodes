@@ -12,13 +12,14 @@ proxies:
   server: 38.207.142.92
   type: ss
 - cipher: aes-256-gcm
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
+  name: '🇭🇰 香港 | HKG #3'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
   type: ss
+  udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰 香港|@ripaojiedian
+  name: 🇭🇰HK_1|1.1MB/s
   password: 2902c46c8493
   port: 443
   server: 56481.df6h451rh.xin
@@ -36,7 +37,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_1|2.4MB/s
+  name: 🇭🇰 香港 | HKG 2
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -44,19 +45,46 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇭🇰HK_2|1.5MB/s
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- auth: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
-  name: 🇭🇰 香港 | HKG
-  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
-  port: 20000
-  ports: 20000-50000
-  server: 209.9.200.67
+- fingerprint: ''
+  name: 🇭🇰 香港 | HKG 6
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
   skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+  username: 0324fbc29561
+- name: 🇭🇰HK_3|2.4MB/s
+  port: 8080
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+- alpn:
+  - h2
+  - http/1.1
+  name: 🇭🇰 香港 | HKG
+  password: 1aec6745-e793-4326-9b0a-486175a8adb8
+  port: 42105
+  server: taiji.lol
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 59317
+  server: 156.245.236.104
+  tls: false
+  type: vless
+  udp: true
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  ws-opts:
+    path: /adac6223
+- name: '🇭🇰 香港 | HKG #6'
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27120
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
