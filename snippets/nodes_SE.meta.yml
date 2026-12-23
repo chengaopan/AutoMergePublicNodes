@@ -1,18 +1,23 @@
 proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - cipher: aes-256-gcm
   name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.9
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.27
@@ -29,11 +34,43 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- name: '🇸🇪 瑞典 | SWE #1'
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '🇸🇪 瑞典 | SWE #2'
+  network: xhttp
+  port: 443
+  server: local.bntabriz.ir
+  servername: cdn.akamai.steamstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 72efeb69-c148-56a3-bf35-9089d36822e7
+  xhttp-opts:
+    host: cameron.global.ssl.fastly.net
+    mode: auto
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 瑞典 | SWE 3
+  port: 11371
+  server: 138.199.55.236
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h2
   client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  name: '🇸🇪 瑞典 | SWE #1'
+  name: '🇸🇪 瑞典 | SWE #4'
   network: xhttp
   port: 443
   server: vpnosiris-id-3.avngshop.ir
@@ -51,21 +88,10 @@ proxies:
     x-padding-bytes: 32-256
 - alterId: 0
   cipher: auto
-  name: 🇸🇪 瑞典 | SWE 2
-  port: 11371
-  server: 151.247.88.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇸🇪 瑞典 | SWE #2'
+  name: '🇸🇪 瑞典 | SWE #3'
   network: tcp
   port: 11371
-  server: 151.247.88.15
+  server: 138.199.55.236
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
