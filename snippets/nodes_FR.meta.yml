@@ -57,27 +57,22 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.22
   type: ss
-- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+- name: '🇫🇷 法国 | FRA #3'
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+  udp: true
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
@@ -94,45 +89,47 @@ proxies:
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - alpn:
   - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_2|1.0MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d5a86645-68bb-4feb-83f5-f6809982d5ac.1.GyNFKjoUvnZsn9wLB1BkbJWnrDod5VI1lKe4umOlUX4
-  name: 🇫🇷 法国 | FRA
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d5a86645-68bb-4feb-83f5-f6809982d5ac.1.GyNFKjoUvnZsn9wLB1BkbJWnrDod5VI1lKe4umOlUX4
-  port: 443
-  server: 166.0.150.44
-  skip-cert-verify: true
-  sni: 166.0.150.44
-  type: hysteria2
-- alpn:
-  - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷 法国 | FRA 2
+  name: 🇫🇷 法国 | FRA
   port: 36699
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
   type: hysteria
   up: 11
-- name: '🇫🇷 法国 | FRA #1'
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d5a86645-68bb-4feb-83f5-f6809982d5ac.1.GyNFKjoUvnZsn9wLB1BkbJWnrDod5VI1lKe4umOlUX4
-  port: 443
-  server: 166.0.150.44
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: 🇫🇷 法国 | FRA 2
+  port: 55668
+  server: 195.154.44.227
   skip-cert-verify: true
-  sni: 166.0.150.44
-  tls: false
-  type: hysteria2
+  type: hysteria
+  up: 20
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  name: '🇫🇷 法国 | FRA #2'
+  network: xhttp
+  port: 443
+  server: vpnosiris-id-3.avngshop.ir
+  servername: office.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
+  xhttp-opts:
+    host: ulvazoren.global.ssl.fastly.net
+    mode: auto
+    path: /
+    sc-max-each-post-bytes: 32768
+    sc-min-posts-interval-ms: 5
+    x-padding-bytes: 32-256
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
