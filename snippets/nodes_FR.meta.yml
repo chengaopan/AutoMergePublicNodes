@@ -1,5 +1,5 @@
 proxies:
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -13,12 +13,6 @@ proxies:
     path: /vless/
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.87
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.92.58.36
@@ -77,14 +71,13 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- name: '🇫🇷 法国 | FRA #1'
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
@@ -99,18 +92,16 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
+- alterId: 0
+  cipher: auto
   name: 🇫🇷 法国 | FRA
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
+  port: 11371
+  server: 38.109.228.67
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  type: hysteria
-  up: 11
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
@@ -122,6 +113,34 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: 20
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA 3
+  port: 11371
+  server: 23.162.152.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 11371
+  server: 38.109.228.67
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #2'
+  network: tcp
+  port: 11371
+  server: 23.162.152.123
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
