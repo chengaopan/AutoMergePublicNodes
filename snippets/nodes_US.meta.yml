@@ -78,27 +78,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: '🇦🇺 澳大利亚 | AUS #1'
-  password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  network: xhttp
-  port: 443
-  server: 201.34.142.108
-  servername: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -125,45 +104,6 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #3'
-  network: xhttp
-  port: 8443
-  server: us1.relaysurf.icu
-  servername: us1.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    host: us1.relaysurf.icu
-    mode: packet-up
-    path: /connect
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
-  network: ws
-  port: 443
-  server: workable-monster-18048-2053.box.upstash.dev
-  servername: workable-monster-18048-2053.box.upstash.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 538b9977-6669-42f9-b6c9-7457ecd017df
-  ws-opts:
-    headers:
-      Host: workable-monster-18048-2053.box.upstash.dev
-    path: /
-- name: 🇺🇸 美国 | USA 7
-  password: a490467c-f9cc-48a8-a70f-cee03377b971
-  port: 10022
-  server: noded10.gykisjdcth.top
-  skip-cert-verify: true
-  sni: noded10.gykisjdcth.top
-  type: anytls
-  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
