@@ -3,6 +3,12 @@ proxies:
   name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 178.93.212.18
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 178.93.212.63
   type: ss
 - cipher: aes-256-gcm
@@ -21,16 +27,22 @@ proxies:
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.117
+  server: 178.93.212.198
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.153
+  server: 178.93.212.117
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.153
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
@@ -41,18 +53,23 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- name: 🇨🇦CA_1|1.0MB/s
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_1|1.0MB/s
+  network: ws
   port: 443
-  server: 206.223.183.21
-  skip-cert-verify: true
+  server: scanned-besides-minute-automation.trycloudflare.com
+  servername: scanned-besides-minute-automation.trycloudflare.com
+  skip-cert-verify: false
   tls: true
-  type: http
-- name: 🇨🇦CA_2|2.0MB/s
-  port: 9443
-  server: 23.169.224.34
-  skip-cert-verify: true
-  tls: true
-  type: http
+  type: vmess
+  udp: true
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  ws-opts:
+    headers:
+      Host: scanned-besides-minute-automation.trycloudflare.com
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+  xudp: true
 - name: CA_speednode_0001
   port: 443
   server: 142.44.210.129
