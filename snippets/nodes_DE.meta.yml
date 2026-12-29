@@ -60,12 +60,29 @@ proxies:
   port: 19999
   server: 64.204.147.180
   type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.99
-  type: ss
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - newde2.setmedia.ir
+    path:
+    - /digikala
+  name: 🇩🇪DE_2|4.0MB/s
+  network: http
+  port: 8080
+  server: 178.83.46.80
+  type: vless
+  udp: true
+  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  xudp: true
+- name: 🇩🇪DE_3|3.9MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
@@ -73,17 +90,49 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_2|1.1MB/s|K001-260618
-  password: 'null'
+- name: US_speednode_0179
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0012
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_9|1.2MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.49.41
+  type: ss
+  udp: true
+- name: 🇩🇪DE_10|2.1MB/s
+  password: 'null'
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
   username: 'null'
-  x-toolall-mihomo: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
