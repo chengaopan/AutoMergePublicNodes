@@ -1,6 +1,32 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
+- name: '@WallWeb Enzonic 🇫🇷 France Rou...'
+  obfs: salamander
+  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
+  password: frRpTvTxsCwm4vWGz88LMgoe
+  port: 21401
+  server: 51.254.243.107
+  skip-cert-verify: false
+  sni: eu1.px.enzonic.com
+  tls: false
+  type: hysteria2
+- name: '@WallWeb Enzonic 🇫🇷 France Rou... #1'
+  obfs: salamander
+  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
+  password: frRpTvTxsCwm4vWGz88LMgoe
+  port: 21401
+  server: eu1.px.enzonic.com
+  skip-cert-verify: false
+  sni: eu1.px.enzonic.com
+  tls: false
+  type: hysteria2
+- cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.149
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   password: rvwD6ST56X0IqCVxinkkz7
   port: 22
   server: 54.36.209.221
@@ -73,7 +99,7 @@ proxies:
   type: ss
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -85,37 +111,33 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🇫🇷FR_1|1.2MB/s
-  port: 443
-  server: 141.94.16.250
+- auth: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
+  name: '🇫🇷 法国 | FRA #2'
+  password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
+  port: 8443
+  server: 135.126.18.11
+  skip-cert-verify: true
+  sni: fr.static-s3.org
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
+  name: 🇫🇷FR_3|1006KB/s
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: FR_speednode_0016
+  port: 23856
+  server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
-  skip-cert-verify: true
-  type: hysteria
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA 2
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
   udp: true
-  up: 11
 - name: FR_speednode_0017
   password: None
   port: 23856
