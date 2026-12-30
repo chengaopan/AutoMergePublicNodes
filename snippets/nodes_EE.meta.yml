@@ -1,13 +1,4 @@
 proxies:
-- name: 🇪🇪253746 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
-  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
-  port: 8443
-  server: 79.98.37.253
-  sni: vpn-rating.space
-  tls: false
-  type: hysteria2
 - cipher: aes-256-gcm
   name: 🇪🇪[www.v2nodes.com] ss-EE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -17,16 +8,29 @@ proxies:
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: chrome
-  name: 🇪🇪EE_1|2.8MB/s
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇪🇪EE_1|1.7MB/s
   network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
+  port: 443
+  server: brba.onlinevsegda.com
+  servername: brba.onlinevsegda.com
   tls: true
   type: vless
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
   xhttp-opts:
+    host: brba.onlinevsegda.com
     mode: packet-up
-    path: /connect
+    path: /assets/transport/
+    sc-max-each-post-bytes: 8192
+    seq-key: seq
+    seq-placement: query
+    session-key: session_id
+    session-placement: cookie
+    uplink-chunk-size: 2048
+    uplink-data-key: X-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+  xudp: true

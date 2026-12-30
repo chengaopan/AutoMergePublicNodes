@@ -40,22 +40,26 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_1|3.4MB/s
-  network: xhttp
-  port: 443
-  server: 52.84.150.167
-  servername: sh.zyrpaketsalam.online
-  tls: true
-  type: vless
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - ttse.sublinkplas.ir
+    method: GET
+    path:
+    - /
+  name: '🇸🇪 瑞典 | SWE #1'
+  network: http
+  port: 37703
+  server: ttse.sublinkplas.ir
+  skip-cert-verify: true
+  tls: false
+  type: vmess
   udp: true
-  uuid: 65e817bd-d972-489d-865c-1a165dee79df
-  xhttp-opts:
-    host: sh.zyrpaketsalam.online
-    mode: packet-up
-    path: /api/sync/v3
-  xudp: true
+  uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60
