@@ -1,6 +1,31 @@
 proxies:
-- client-fingerprint: chrome
+- name: vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  client-fingerprint: chrome
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: ws
+  port: 443
+  server: 104.21.46.87
+  servername: lunex.zonexbest.xyz
+  tls: true
+  type: vless
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  ws-opts:
+    headers:
+      Host: lunex.zonexbest.xyz
+    path: /Lunex
+- client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   network: ws
   port: 443
   server: 45.135.235.1
@@ -16,20 +41,20 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   port: 443
   server: g-input-1.kryvento.ir
   servername: g-output-1.kryvento.ir
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
   port: 443
   server: 91.98.98.152
   tls: false
   type: vless
   uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   port: 443
   server: leviko-de2771.shopingggg.ir
   tls: false
@@ -38,25 +63,19 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
-  password: yb8c8s5gpblyhia7
-  port: 443
-  server: 172.238.113.152
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
   password: YxcLKKJQXxQYojaF
   port: 22
   server: 185.184.128.1
   type: ss
 - cipher: 2022-blake3-aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
   password: 2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=:CMBMnSP+DiD1uWnX5YetmRLXHuwz5p0vJ5iZTEOjnZM=
   port: 55315
   server: dc.goharirad.sbs
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #4'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.20.235
@@ -73,24 +92,113 @@ proxies:
   port: 19999
   server: 82.153.62.54
   type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.180
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_3|2.8MB/s
+  name: '🇳🇱 荷兰 | NLD #6'
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: '🇩🇪 德国 | DEU #14'
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- name: 🇩🇪DE_2|3.3MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: US_speednode_0170
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_4|1.0MB/s|K001-260618
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #1'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.184.48
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #3'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.185.104
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.181.176
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #5'
+  network: xhttp
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 7
+  port: 443
+  server: 188.40.20.154
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #9'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.184.200
   type: ss
   udp: true
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #3'
+  name: '🇩🇪 德国 | DEU #11'
   network: xhttp
   port: 443
   server: img.lumenassets.top
@@ -104,99 +212,47 @@ proxies:
     mode: auto
     path: /assets/e23e6cf04eeeefcc
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_2|2.2MB/s
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.48
-  type: ss
-  udp: true
-- name: 🇩🇪DE_3|1.0MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: 🇩🇪DE_4|1.8MB/s
-  network: xhttp
-  port: 443
-  server: media.lumenassets.top
-  servername: media.lumenassets.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    mode: auto
-    path: /assets/2d7fabfa0608cc00
-  xudp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #1'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.49.41
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.48.66
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.178.216
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #6'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.200
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #7'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.170.249
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - ir.sanich.loc.cc
-    method: GET
-    path:
-    - /google.com
-  name: '🇩🇪 德国 | DEU #8'
-  network: http
-  port: 25833
-  server: ir.sanich.loc.cc
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #10'
+  name: '🇩🇪 德国 | DEU #12'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.245.174.186
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #13'
+  network: xhttp
+  port: 8443
+  server: 31.77.248.237
+  servername: fi1.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #15'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.130.164
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #17'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.51.189
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #18'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.179.3
   type: ss
   udp: true
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
@@ -207,7 +263,7 @@ proxies:
     method: GET
     path:
     - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #12'
+  name: '🇩🇪 德国 | DEU #19'
   network: http
   port: 80
   server: grs3.camellora1.ir
@@ -215,26 +271,15 @@ proxies:
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- encryption: mlkem768x25519plus.native.0rtt.q-9JU5G8qZ3ANz0caeDgtuK5vcIIeUGkTO3oz6XwG0E
-  name: '🇩🇪 德国 | DEU #13'
-  network: ws
-  port: 8080
-  server: banana.waldron.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 357b8e71-d117-47f0-8ce6-c40b0d82fa1f
-  ws-opts:
-    headers:
-      Host: Gt646Apxada0ZDI6C.zelmiko.ir
-    path: /
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #16'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #7'
+  network: tcp
   port: 443
-  server: 47.87.179.3
-  type: ss
-  udp: true
+  server: 188.40.20.154
+  tls: false
+  type: vmess
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125

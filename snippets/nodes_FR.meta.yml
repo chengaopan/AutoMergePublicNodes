@@ -37,12 +37,6 @@ proxies:
   port: 19999
   server: 38.109.228.149
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
-  password: rvwD6ST56X0IqCVxinkkz7
-  port: 22
-  server: 54.36.209.221
-  type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -101,12 +95,6 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.22
   type: ss
 - alpn:
@@ -124,6 +112,22 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #1'
+  network: xhttp
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  xhttp-opts:
+    host: drdrqex.omegagr.online
+    mode: stream-up
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+- alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
@@ -133,28 +137,8 @@ proxies:
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
   up: 11
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #1'
-  network: xhttp
-  port: 443
-  server: 193.148.253.228
-  servername: mama2a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 276cd6d9-d314-48b4-9834-eefb0b7b585f
-  xhttp-opts:
-    host: mama2a.baklajann.ru
-    mode: auto
-    path: /
-    sc-max-each-post-bytes: 524288
 - alpn:
   - h3
   auth-str: dongtaiwang.com
