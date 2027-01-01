@@ -12,6 +12,41 @@ proxies:
     headers:
       Host: permskiykray.click
     path: /
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  port: 443
+  server: g-input-1.kryvento.ir
+  servername: g-output-1.kryvento.ir
+  tls: true
+  type: vless
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  network: ws
+  port: 443
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  tls: true
+  type: vless
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  ws-opts:
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+    path: /AXiiovrXQp
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -28,16 +63,22 @@ proxies:
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.180
+  server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.99
+  server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.99
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.18
@@ -49,12 +90,12 @@ proxies:
   server: 34.247.66.20
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.178.184
-  type: ss
+- name: DK_speednode_0007
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
 - name: DE_speednode_0001
   port: 443
@@ -62,6 +103,27 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: DK_speednode_0004
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.178.184
+  type: ss
   udp: true
 - name: DE_speednode_0002
   port: 443

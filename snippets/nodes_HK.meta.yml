@@ -1,22 +1,26 @@
 proxies:
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
-  network: ws
-  port: 443
-  server: tool.toolfable.com
-  servername: tool.toolfable.com
-  tls: true
-  type: vless
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  ws-opts:
-    headers:
-      Host: tool.toolfable.com
-    path: /70079ed6b1a3
 - cipher: aes-256-gcm
   name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
+- alpn:
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇭🇰HK_1|3.0MB/s
+  network: xhttp
+  port: 8443
+  server: 162.159.141.236
+  servername: hktk.210z.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  xhttp-opts:
+    host: hktk.210z.dev
+    mode: auto
+    path: /tiktok
+  xudp: true
