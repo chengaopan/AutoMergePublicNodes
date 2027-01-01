@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -104,52 +104,24 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: SG_speednode_0136
-  port: 443
-  server: 154.26.139.14
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  port: 8443
+  server: sg2.spread-dev.com
+  servername: sg2.spread-dev.com
   skip-cert-verify: true
   tls: true
-  type: http
+  type: vmess
   udp: true
-- name: SG_speednode_0128
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0146
-  port: 443
-  server: 154.26.138.233
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇸🇬SG_5|2.8MB/s
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #2'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 46.137.197.140
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  ws-opts:
+    headers:
+      Host: sg2.spread-dev.com
+    path: /a596c1dbbd730/
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -167,6 +139,13 @@ proxies:
 - name: SG_speednode_0127
   port: 443
   server: 154.26.138.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0128
+  port: 443
+  server: 154.26.138.241
   skip-cert-verify: true
   tls: true
   type: http
@@ -220,9 +199,23 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0137
   port: 443
   server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
@@ -272,6 +265,13 @@ proxies:
 - name: SG_speednode_0145
   port: 443
   server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0146
+  port: 443
+  server: 154.26.138.233
   skip-cert-verify: true
   tls: true
   type: http
