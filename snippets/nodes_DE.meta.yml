@@ -23,23 +23,10 @@ proxies:
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  network: ws
-  port: 443
-  server: lay-prairie-corporation-lines.trycloudflare.com
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  tls: true
-  type: vless
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  ws-opts:
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
-    path: /AXiiovrXQp
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -84,18 +71,97 @@ proxies:
   server: 82.153.62.18
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 德国2|@ripaojiedian
-  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 34.247.66.20
+  server: 47.245.174.186
   type: ss
+- encryption: mlkem768x25519plus.native.0rtt.K8eL5Z_OJxDvZjuhMYqNwVi23FNw-OaR-IeavR5WRhc
+  name: 🇩🇪DE_1|1.3MB/s
+  network: xhttp
+  port: 443
+  server: ww.fervian.ir
+  type: vless
   udp: true
-- name: DK_speednode_0007
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
+  uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
+  xhttp-opts:
+    host: tgju.org
+    mode: auto
+    path: /قیمت-دلار
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_2|3.2MB/s
+  network: xhttp
+  port: 443
+  server: 188.72.112.1
+  servername: de-cdn.uprvpnlisa.online
   tls: true
-  type: http
+  type: vless
+  udp: true
+  uuid: fb300475-c36e-426c-b099-91c7ca56e7d6
+  xhttp-opts:
+    host: de-cdn.uprvpnlisa.online
+    mode: packet-up
+    path: /api/v4/sync/
+    reuse-settings:
+      c-max-reuse-times: '0'
+      max-concurrency: 16-32
+      max-connections: '0'
+    seq-key: sync_seq
+    seq-placement: cookie
+    session-key: sync_sid
+    session-placement: cookie
+    uplink-data-key: X-Sync-Part
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+    x-padding-header: X-Sync-Token
+    x-padding-key: _st
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: queryInHeader
+  xudp: true
+- encryption: mlkem768x25519plus.native.0rtt.D14Ko__pI9wsfHgUtWe_pPdOBUNbIMq81c1w1SH2Nw4
+  name: 🇩🇪DE_3|1.2MB/s
+  network: tcp
+  port: 27208
+  server: www.fervian.ir
+  type: vless
+  udp: true
+  uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_4|1.4MB/s
+  network: xhttp
+  port: 443
+  server: 45.147.159.56
+  servername: mama1a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: da4b7a34-2382-4d87-a37c-835fb9e4e3db
+  xhttp-opts:
+    host: mama1a.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      h-keep-alive-period: 30
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-connections: '4'
+    sc-max-each-post-bytes: 524288
+  xudp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.178.184
+  type: ss
   udp: true
 - name: DE_speednode_0001
   port: 443
@@ -103,27 +169,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: DK_speednode_0004
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.178.184
-  type: ss
   udp: true
 - name: DE_speednode_0002
   port: 443
