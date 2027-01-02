@@ -19,26 +19,45 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
 - cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  name: '🇫🇷 法国 | FRA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.26
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.99
+  server: 79.127.134.243
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 38.109.228.99
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.109.228.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #4'
   password: rvwD6ST56X0IqCVxinkkz7
   port: 22
   server: 54.36.209.221
@@ -126,70 +145,49 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_1|1.4MB/s
-  port: 24667
-  server: 62.210.70.191
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇫🇷 法国 | FRA 2
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
   skip-cert-verify: true
   type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_2|1021KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.128.117.185
-  type: ss
-  udp: true
+  up: 11
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国 | FRA
-  port: 1270
-  server: 38.109.228.106
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | FRA 2
-  port: 1270
-  server: 79.127.134.243
+  name: 🇫🇷 法国 | FRA 3
+  port: 11371
+  server: 38.109.228.7
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国 | FRA 3
-  password: dongtaiwang.com
-  port: 55001
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-- cipher: aes-256-gcm
+- alpn:
+  - h2
+  client-fingerprint: ios
+  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
   name: '🇫🇷 法国 | FRA #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.134.243
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #1'
-  network: tcp
-  port: 1270
-  server: 38.109.228.106
+  network: xhttp
+  port: 443
+  server: fastly2.mobilekiyani.ir
+  servername: cdn.akamai.steamstatic.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  udp: true
+  uuid: 86b7809e-f8ba-4d37-919a-b369e1db7fdb
+  xhttp-opts:
+    host: gage.global.ssl.fastly.net
+    mode: auto
+    path: /
 - alterId: 0
   cipher: auto
   name: '🇫🇷 法国 | FRA #2'
   network: tcp
-  port: 1270
-  server: 79.127.134.243
+  port: 11371
+  server: 38.109.228.7
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
